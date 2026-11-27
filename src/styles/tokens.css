@@ -1,0 +1,221 @@
+:root {
+  --bg-canvas: #F4F0E8;
+  --bg-surface: #ECE6DA;
+  --ink-primary: #242321;
+  --ink-secondary: #615B53;
+  --ink-muted: #A49B90;
+  --accent-burnt: #C66A35;
+  --accent-burnt-deep: #A85322;
+  --hairline: rgba(36, 35, 33, 0.14);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Visible accessible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-burnt);
+  outline-offset: 3px;
+}
+
+/* Fluid editorial typography scale */
+.text-hero {
+  font-size: clamp(2.85rem, 5.8vw, 5.5rem); /* ~46px mobile -> 76–88px desktop */
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+}
+
+.text-section {
+  font-size: clamp(2.1rem, 3.8vw, 3.75rem); /* ~34px mobile -> 48–60px desktop */
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+}
+
+.text-section-lead {
+  font-size: clamp(1.95rem, 3.2vw, 3.15rem); /* Balanced multi-line editorial lead (~50px desktop) */
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.text-project {
+  font-family: 'Playfair Display', 'Instrument Serif', Georgia, serif;
+  font-size: clamp(1.65rem, 2.5vw, 2.5rem); /* ~26.4px mobile -> 36–40px desktop */
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+.text-body {
+  font-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem); /* 16–18px */
+  line-height: 1.7;
+}
+
+/* Distinct Warm Editorial Section Backgrounds */
+
+/* Top Navbar: Warm smoked umber-charcoal (#3D3731) with fine square grid & seamless bottom feather */
+.bg-editorial-navbar {
+  position: sticky;
+  top: 0;
+  isolation: isolate;
+  background-color: #3D3731;
+  background-image:
+    linear-gradient(to right, rgba(244, 240, 232, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 240, 232, 0.045) 1px, transparent 1px),
+    radial-gradient(ellipse 70% 160% at 18% 45%, rgba(110, 96, 82, 0.26), transparent 72%);
+  background-size: 24px 24px, 24px 24px, 100% 100%;
+}
+
+.bg-editorial-navbar::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 26px;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(
+    to bottom,
+    rgba(61, 55, 49, 0.24) 0%,
+    rgba(61, 55, 49, 0.08) 55%,
+    rgba(244, 240, 232, 0) 100%
+  );
+  filter: blur(8px);
+}
+
+/* 00 Hero: Warm Ivory base with blurred atmospheric dune texture & smooth transitions */
+.bg-editorial-hero {
+  background-color: #F4F0E8;
+}
+
+.hero-navbar-blend-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 240, 232, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 240, 232, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.hero-navbar-blend-wash {
+  background: linear-gradient(
+    to bottom,
+    rgba(61, 55, 49, 0.96) 0%,
+    rgba(61, 55, 49, 0.86) 16%,
+    rgba(61, 55, 49, 0.36) 40%,
+    rgba(130, 118, 106, 0.14) 68%,
+    rgba(244, 240, 232, 0) 100%
+  );
+  filter: blur(16px);
+}
+
+.hero-sand-layer {
+  background-image: url('/images/hero-dunes.jpg');
+  background-size: cover;
+  background-position: center 42%;
+  background-repeat: no-repeat;
+  opacity: 0.28;
+  filter: blur(6px) contrast(1.28) sepia(0.12);
+  transform: scale(1.05);
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.92) 54%,
+    rgba(0, 0, 0, 0.4) 80%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.92) 54%,
+    rgba(0, 0, 0, 0.4) 80%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+.hero-ivory-wash {
+  background: linear-gradient(
+    to bottom,
+    rgba(244, 240, 232, 0.06) 0%,
+    rgba(244, 240, 232, 0.1) 54%,
+    rgba(244, 240, 232, 0.74) 84%,
+    #ECE6DA 100%
+  );
+}
+
+/* 01 About: Warm Sand spread with fine archival diagonal weave */
+.bg-editorial-about {
+  background-color: #ECE6DA;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 82% 24%, rgba(244, 240, 232, 0.55), transparent 70%),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(36, 35, 33, 0.018) 0px,
+      rgba(36, 35, 33, 0.018) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+}
+
+/* 02 Projects: Technical blueprint grid over warm ivory */
+.bg-editorial-projects {
+  background-color: #F4F0E8;
+  background-image:
+    linear-gradient(to right, rgba(36, 35, 33, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 35, 33, 0.04) 1px, transparent 1px),
+    linear-gradient(to right, rgba(36, 35, 33, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 35, 33, 0.065) 1px, transparent 1px);
+  background-size: 32px 32px, 32px 32px, 160px 160px, 160px 160px;
+}
+
+/* 03 Skills: Structured warm alabaster canvas with subtle tonal depth */
+.bg-editorial-skills {
+  background-color: #EFEAE0;
+  background-image:
+    radial-gradient(ellipse 65% 60% at 18% 50%, rgba(244, 240, 232, 0.7), transparent 70%),
+    linear-gradient(to bottom, rgba(164, 155, 144, 0.08) 0%, transparent 18%, transparent 82%, rgba(164, 155, 144, 0.08) 100%);
+}
+
+/* 04 Achievements: Richer muted sand tone with soft warm wash */
+.bg-editorial-achievements {
+  background-color: #E7DFD0;
+  background-image:
+    radial-gradient(ellipse 60% 55% at 22% 35%, rgba(198, 106, 53, 0.065), transparent 70%),
+    radial-gradient(ellipse 75% 70% at 85% 80%, rgba(244, 240, 232, 0.42), transparent 75%);
+}
+
+/* 05 Certifications: Clean archival document paper with subtle fiber texture */
+.bg-editorial-certifications {
+  background-color: #F6F3EB;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(36, 35, 33, 0.015) 0px,
+      rgba(36, 35, 33, 0.015) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(236, 230, 218, 0.45), transparent 70%);
+}
+
+/* 06 Contact & Footer: Deep warm charcoal finish */
+.bg-editorial-contact {
+  background-color: #242321;
+  background-image:
+    radial-gradient(ellipse 60% 55% at 88% 18%, rgba(198, 106, 53, 0.12), transparent 70%),
+    linear-gradient(to right, rgba(244, 240, 232, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 240, 232, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#ECE6DA"/>
+  <!-- Architectural grid -->
+  <g stroke="#242321" stroke-opacity="0.1" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="600"/>
+    <line x1="240" y1="0" x2="240" y2="600"/>
+    <line x1="480" y1="0" x2="480" y2="600"/>
+    <line x1="720" y1="0" x2="720" y2="600"/>
+    <line x1="880" y1="0" x2="880" y2="600"/>
+    <line x1="0" y1="90" x2="960" y2="90"/>
+    <line x1="0" y1="300" x2="960" y2="300"/>
+    <line x1="0" y1="510" x2="960" y2="510"/>
+  </g>
+  <!-- Top metadata bar -->
+  <text x="80" y="62" font-family="monospace" font-size="13" fill="#5E5850" letter-spacing="2">PROJECT 01 · SAR MARITIME INTELLIGENCE</text>
+  <text x="880" y="62" text-anchor="end" font-family="monospace" font-size="13" fill="#C66A35" letter-spacing="1.5">VV / VH POLARIZATION</text>
+
+  <!-- SAR Swath contour visualization -->
+  <g transform="translate(120, 125)">
+    <rect width="460" height="330" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.22"/>
+    <path d="M40 240 C110 190, 175 215, 235 160 C290 110, 360 120, 420 75" stroke="#242321" stroke-opacity="0.35" stroke-width="1.25" stroke-dasharray="4 4"/>
+    <path d="M55 275 C135 235, 200 250, 275 190 C335 145, 385 155, 430 115" stroke="#242321" stroke-opacity="0.2" stroke-width="1"/>
+    <!-- Oil spill segmentation mask -->
+    <path d="M168 188 C195 148, 256 142, 294 166 C322 184, 314 226, 274 238 C236 249, 152 214, 168 188 Z" fill="#C66A35" fill-opacity="0.22" stroke="#C66A35" stroke-width="2"/>
+    <path d="M206 184 C226 168, 260 166, 276 184 C284 196, 266 212, 238 214 C214 216, 195 194, 206 184 Z" fill="#C66A35" fill-opacity="0.35"/>
+    <!-- Reticle -->
+    <circle cx="242" cy="192" r="56" stroke="#242321" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+    <line x1="242" y1="126" x2="242" y2="258" stroke="#242321" stroke-opacity="0.25"/>
+    <line x1="176" y1="192" x2="308" y2="192" stroke="#242321" stroke-opacity="0.25"/>
+    <text x="18" y="28" font-family="monospace" font-size="11" fill="#5E5850">GEOTIFF · RASTERIO · U-NET MASK</text>
+    <text x="18" y="312" font-family="monospace" font-size="11" fill="#242321">ANOMALY SEGMENTATION CONFIRMED</text>
+  </g>
+
+  <!-- Right pipeline stack -->
+  <g transform="translate(620, 125)">
+    <rect width="260" height="72" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.2"/>
+    <text x="18" y="30" font-family="monospace" font-size="11" fill="#C66A35">01 · INGESTION</text>
+    <text x="18" y="52" font-family="sans-serif" font-size="15" font-weight="600" fill="#242321">SAR VV/VH + GeoTIFF</text>
+
+    <rect y="128" width="260" height="72" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.2"/>
+    <text x="18" y="158" font-family="monospace" font-size="11" fill="#C66A35">02 · SEGMENTATION</text>
+    <text x="18" y="180" font-family="sans-serif" font-size="15" font-weight="600" fill="#242321">Custom PyTorch U-Net</text>
+
+    <rect y="256" width="260" height="74" fill="#242321"/>
+    <text x="18" y="286" font-family="monospace" font-size="11" fill="#C66A35">03 · INTEGRITY</text>
+    <text x="18" y="308" font-family="sans-serif" font-size="15" font-weight="600" fill="#F4F0E8">SHA-256 Evidence Hash</text>
+
+    <line x1="130" y1="72" x2="130" y2="128" stroke="#242321" stroke-opacity="0.4"/>
+    <line x1="130" y1="200" x2="130" y2="256" stroke="#242321" stroke-opacity="0.4"/>
+  </g>
+
+  <text x="80" y="548" font-family="Georgia, serif" font-size="30" fill="#242321">AQUA INTEL AI</text>
+  <text x="880" y="548" text-anchor="end" font-family="monospace" font-size="12" fill="#5E5850">FASTAPI · REACT · TYPESCRIPT</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#ECE6DA"/>
+  <g stroke="#242321" stroke-opacity="0.1" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="600"/>
+    <line x1="480" y1="0" x2="480" y2="600"/>
+    <line x1="880" y1="0" x2="880" y2="600"/>
+    <line x1="0" y1="90" x2="960" y2="90"/>
+    <line x1="0" y1="510" x2="960" y2="510"/>
+  </g>
+  <text x="80" y="62" font-family="monospace" font-size="13" fill="#5E5850" letter-spacing="2">PROJECT 04 · TCS TECHNOLOGY DAY PROTOTYPE</text>
+  <text x="880" y="62" text-anchor="end" font-family="monospace" font-size="13" fill="#C66A35" letter-spacing="1.5">TEAM CONTRIBUTION</text>
+
+  <!-- Top KPI Timeline -->
+  <g transform="translate(80, 124)">
+    <rect width="800" height="145" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.22"/>
+    <text x="20" y="30" font-family="monospace" font-size="11" fill="#5E5850">PRODUCTION TIMELINE &amp; KPI LEAD-LAG CORRELATION</text>
+    <polyline points="32,110 140,104 240,106 330,78 415,46 510,56 620,96 760,94" stroke="#242321" stroke-width="2" fill="none"/>
+    <polyline points="32,118 175,114 280,108 370,88 455,66 560,72 670,106 760,106" stroke="#C66A35" stroke-width="1.75" stroke-dasharray="4 4" fill="none"/>
+    <circle cx="415" cy="46" r="5" fill="#C66A35"/>
+    <text x="430" y="49" font-family="monospace" font-size="11" fill="#C66A35">ANOMALY WINDOW</text>
+  </g>
+
+  <!-- Bottom 3 Pillars -->
+  <g transform="translate(80, 296)">
+    <rect width="250" height="164" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.22"/>
+    <text x="20" y="34" font-family="monospace" font-size="11" fill="#C66A35">01 · CLASSIFICATION</text>
+    <text x="20" y="64" font-family="sans-serif" font-size="16" font-weight="600" fill="#242321">6M Evidence Matrix</text>
+    <text x="20" y="96" font-family="monospace" font-size="11" fill="#5E5850">MAN · MACHINE · MATERIAL</text>
+    <text x="20" y="116" font-family="monospace" font-size="11" fill="#5E5850">METHOD · MEASUREMENT</text>
+
+    <rect x="275" width="250" height="164" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.22"/>
+    <text x="295" y="34" font-family="monospace" font-size="11" fill="#C66A35">02 · VERIFICATION</text>
+    <text x="295" y="64" font-family="sans-serif" font-size="16" font-weight="600" fill="#242321">Hypothesis Ranking</text>
+    <text x="295" y="96" font-family="monospace" font-size="11" fill="#5E5850">COUNTER-EVIDENCE CHECKS</text>
+    <text x="295" y="116" font-family="monospace" font-size="11" fill="#5E5850">HISTORICAL INCIDENTS</text>
+
+    <rect x="550" width="250" height="164" fill="#242321"/>
+    <text x="570" y="34" font-family="monospace" font-size="11" fill="#C66A35">03 · SYNTHESIS</text>
+    <text x="570" y="64" font-family="sans-serif" font-size="16" font-weight="600" fill="#F4F0E8">AI RCA Report</text>
+    <text x="570" y="96" font-family="monospace" font-size="11" fill="#A49B90">EVIDENCE-BACKED BRIEF</text>
+  </g>
+
+  <text x="80" y="548" font-family="Georgia, serif" font-size="30" fill="#242321">Production RCA Analyzer</text>
+  <text x="880" y="548" text-anchor="end" font-family="monospace" font-size="12" fill="#5E5850">HACKATHON PROTOTYPE</text>
+</svg>
