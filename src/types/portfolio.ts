@@ -68,5 +68,7 @@ export interface CertificationItem {
   title: string;
   completionNote: string;
   kindLabel: string;
+  completionDate?: string;
+  activities?: string[];
   verificationUrl?: string;
 }

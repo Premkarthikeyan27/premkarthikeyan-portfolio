@@ -28,54 +28,94 @@ export function CertificationsSection() {
               <span className="italic text-burnt">credentials</span>.
             </h2>
             <p className="text-body mt-5 max-w-sm text-taupe-ink">
-              Formal coursework completed through Cisco and NPTEL.
+              Formal coursework completed through Cisco and NPTEL, alongside
+              completed Forage job simulations.
             </p>
           </EditorialReveal>
         </div>
 
         <div className="lg:col-span-8">
           <div className="divide-y divide-charcoal/15 border border-charcoal/15 bg-ivory/85">
-            {certifications.map((cert, idx) => (
-              <EditorialReveal key={`${cert.issuer}-${cert.title}`} delay={idx * 0.04}>
-                <div className="grid grid-cols-1 gap-4 px-5 py-6 sm:grid-cols-12 sm:items-center sm:px-7">
-                  <div className="flex items-baseline gap-3 sm:col-span-3">
-                    <span className="font-mono text-xs tabular-nums text-burnt-deep">
-                      {cert.index}
-                    </span>
-                    <span className="font-mono text-xs uppercase tracking-[0.06em] text-charcoal">
-                      {cert.issuer}
-                    </span>
-                  </div>
+            {certifications.map((cert, idx) => {
+              const hasActivities = Boolean(cert.activities?.length);
 
-                  <div className="sm:col-span-6">
-                    <h3 className="font-serif text-[24px] leading-[1.2] text-charcoal sm:text-[26px]">
-                      {cert.title}
-                    </h3>
-                    <p className="mt-1.5 font-sans text-sm leading-relaxed text-taupe-ink">
-                      {cert.completionNote}
-                    </p>
-                  </div>
-
-                  <div className="sm:col-span-3 sm:text-right">
-                    {cert.verificationUrl ? (
-                      <a
-                        href={cert.verificationUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 font-sans text-sm font-medium text-burnt-deep underline underline-offset-4 hover:text-charcoal"
-                      >
-                        <span>Verify</span>
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </a>
-                    ) : (
-                      <span className="inline-block border border-charcoal/15 bg-sand px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.04em] text-taupe-ink">
-                        {cert.kindLabel}
+              return (
+                <EditorialReveal
+                  key={`${cert.issuer}-${cert.title}`}
+                  delay={idx * 0.04}
+                >
+                  <div
+                    className={`grid grid-cols-1 gap-4 px-5 py-6 sm:grid-cols-12 sm:px-7 ${
+                      hasActivities ? 'sm:items-start' : 'sm:items-center'
+                    }`}
+                  >
+                    <div
+                      className={`flex items-baseline gap-3 sm:col-span-3 ${
+                        hasActivities ? 'sm:pt-1.5' : ''
+                      }`}
+                    >
+                      <span className="shrink-0 font-mono text-xs tabular-nums text-burnt-deep">
+                        {cert.index}
                       </span>
-                    )}
+                      <span className="font-mono text-xs uppercase tracking-[0.06em] text-charcoal">
+                        {cert.issuer}
+                      </span>
+                    </div>
+
+                    <div className="sm:col-span-6">
+                      <h3 className="font-serif text-[24px] leading-[1.2] text-charcoal sm:text-[26px]">
+                        {cert.title}
+                      </h3>
+                      <p className="mt-1.5 font-sans text-sm leading-relaxed text-taupe-ink">
+                        {cert.completionNote}
+                        {cert.completionDate
+                          ? ` · Completed ${cert.completionDate}`
+                          : ''}
+                      </p>
+
+                      {cert.activities && cert.activities.length > 0 && (
+                        <ul className="mt-3 space-y-1.5 border-t border-charcoal/10 pt-3 font-sans text-sm leading-relaxed text-taupe-ink">
+                          {cert.activities.map((activity) => (
+                            <li
+                              key={activity}
+                              className="flex items-start gap-2.5"
+                            >
+                              <span
+                                className="mt-2 h-1 w-1 shrink-0 rounded-full bg-burnt/80"
+                                aria-hidden="true"
+                              />
+                              <span>{activity}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+
+                    <div
+                      className={`sm:col-span-3 sm:text-right ${
+                        hasActivities ? 'sm:pt-1' : ''
+                      }`}
+                    >
+                      {cert.verificationUrl ? (
+                        <a
+                          href={cert.verificationUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 font-sans text-sm font-medium text-burnt-deep underline underline-offset-4 hover:text-charcoal"
+                        >
+                          <span>Verify</span>
+                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </a>
+                      ) : (
+                        <span className="inline-block border border-charcoal/15 bg-sand px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.04em] text-taupe-ink">
+                          {cert.kindLabel}
+                        </span>
+                      )}
+                    </div>
                   </div>
-                </div>
-              </EditorialReveal>
-            ))}
+                </EditorialReveal>
+              );
+            })}
           </div>
         </div>
       </div>
