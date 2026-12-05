@@ -28,7 +28,10 @@ export interface ProjectItem {
   status: string;
   roleNote: string;
   summary: string;
+  highlightsLabel?: string;
   highlights: string[];
+  engineeringFocus?: string[];
+  futureDevelopment?: string[];
   technologies: string[];
   posterUrl: string;
   posterAlt: string;

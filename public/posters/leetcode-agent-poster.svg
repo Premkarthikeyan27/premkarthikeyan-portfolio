@@ -14,26 +14,26 @@
   <g transform="translate(80, 130)">
     <rect width="360" height="330" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.22"/>
     <rect width="360" height="36" fill="#242321"/>
-    <text x="16" y="23" font-family="monospace" font-size="11" fill="#F4F0E8">CHROME EXTENSION · PROBLEM PARSER</text>
+    <text x="16" y="23" font-family="monospace" font-size="11" fill="#F4F0E8">CHROME EXTENSION · PROBLEM DETECTION</text>
     <line x1="24" y1="74" x2="210" y2="74" stroke="#242321" stroke-width="2" stroke-opacity="0.7"/>
     <line x1="24" y1="98" x2="290" y2="98" stroke="#5E5850" stroke-width="1.5" stroke-opacity="0.45"/>
     <line x1="24" y1="118" x2="255" y2="118" stroke="#5E5850" stroke-width="1.5" stroke-opacity="0.45"/>
     <rect x="24" y="150" width="312" height="148" fill="#ECE6DA" stroke="#242321" stroke-opacity="0.16"/>
-    <text x="38" y="178" font-family="monospace" font-size="12" fill="#C66A35">// Editor Insertion Target</text>
-    <text x="38" y="206" font-family="monospace" font-size="12" fill="#242321">def solve(nums: list[int]):</text>
-    <text x="54" y="230" font-family="monospace" font-size="12" fill="#5E5850"># Python / Java / C++ / JS</text>
-    <text x="54" y="254" font-family="monospace" font-size="12" fill="#242321">return candidate_output</text>
+    <text x="38" y="182" font-family="monospace" font-size="11" fill="#C66A35">EDITOR INTEGRATION</text>
+    <text x="38" y="212" font-family="sans-serif" font-size="15" font-weight="600" fill="#242321">Multi-Language Solution Target</text>
+    <text x="38" y="240" font-family="monospace" font-size="12" fill="#5E5850">Python · Java · C++ · JavaScript</text>
+    <text x="38" y="268" font-family="monospace" font-size="11" fill="#5E5850">Automated Test-Case Evaluation</text>
   </g>
 
   <!-- Connecting Bridge -->
   <line x1="440" y1="295" x2="520" y2="295" stroke="#C66A35" stroke-width="2"/>
   <circle cx="480" cy="295" r="5" fill="#C66A35"/>
 
-  <!-- Right: FastAPI + Ollama + Docker Sandbox -->
+  <!-- Right: FastAPI + Ollama + Docker Isolated Runtime -->
   <g transform="translate(520, 130)">
     <rect width="360" height="96" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.22"/>
-    <text x="20" y="34" font-family="monospace" font-size="11" fill="#C66A35">API ORCHESTRATION</text>
-    <text x="20" y="62" font-family="sans-serif" font-size="17" font-weight="600" fill="#242321">FastAPI Service Layer</text>
+    <text x="20" y="34" font-family="monospace" font-size="11" fill="#C66A35">BACKEND LAYER</text>
+    <text x="20" y="62" font-family="sans-serif" font-size="17" font-weight="600" fill="#242321">FastAPI Service</text>
 
     <rect y="118" width="360" height="96" fill="#F4F0E8" stroke="#242321" stroke-opacity="0.22"/>
     <text x="20" y="152" font-family="monospace" font-size="11" fill="#C66A35">LOCAL INFERENCE ENGINE</text>
@@ -41,9 +41,9 @@
 
     <rect y="236" width="360" height="94" fill="#242321"/>
     <text x="20" y="270" font-family="monospace" font-size="11" fill="#C66A35">ISOLATED RUNTIME</text>
-    <text x="20" y="298" font-family="sans-serif" font-size="17" font-weight="600" fill="#F4F0E8">Docker Execution Sandbox</text>
+    <text x="20" y="298" font-family="sans-serif" font-size="17" font-weight="600" fill="#F4F0E8">Docker Execution Environment</text>
   </g>
 
   <text x="80" y="548" font-family="Georgia, serif" font-size="30" fill="#242321">LeetCode AI Agent</text>
-  <text x="880" y="548" text-anchor="end" font-family="monospace" font-size="12" fill="#5E5850">LOCAL INFERENCE · SANDBOXED EXECUTION</text>
+  <text x="880" y="548" text-anchor="end" font-family="monospace" font-size="12" fill="#5E5850">LOCAL INFERENCE · ISOLATED EXECUTION</text>
 </svg>

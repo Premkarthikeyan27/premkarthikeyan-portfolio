@@ -103,7 +103,19 @@ export function ProjectsSection() {
                     {project.summary}
                   </p>
 
-                  <ul className="mt-6 space-y-3 border-t border-charcoal/10 pt-6 font-sans text-[15px] leading-[1.68] text-taupe-ink">
+                  {project.highlightsLabel && (
+                    <p className="mt-6 border-t border-charcoal/10 pt-6 font-mono text-[11px] uppercase tracking-[0.06em] text-burnt-deep">
+                      {project.highlightsLabel}
+                    </p>
+                  )}
+
+                  <ul
+                    className={`space-y-3 font-sans text-[15px] leading-[1.68] text-taupe-ink ${
+                      project.highlightsLabel
+                        ? 'mt-3'
+                        : 'mt-6 border-t border-charcoal/10 pt-6'
+                    }`}
+                  >
                     {project.highlights.map((bullet) => (
                       <li key={bullet} className="flex gap-3">
                         <span
@@ -167,6 +179,55 @@ export function ProjectsSection() {
                   )}
                 </EditorialReveal>
               </div>
+
+              {(project.engineeringFocus?.length ||
+                project.futureDevelopment?.length) && (
+                <div className="lg:col-span-12 lg:order-3">
+                  <EditorialReveal delay={0.08}>
+                    <div className="grid grid-cols-1 gap-8 border-t border-charcoal/10 pt-8 md:grid-cols-2 md:gap-12">
+                      {project.engineeringFocus &&
+                        project.engineeringFocus.length > 0 && (
+                          <div>
+                            <h4 className="font-mono text-[11px] uppercase tracking-[0.06em] text-burnt-deep">
+                              ENGINEERING FOCUS
+                            </h4>
+                            <ul className="mt-4 space-y-2.5 font-sans text-[15px] leading-[1.68] text-taupe-ink">
+                              {project.engineeringFocus.map((item) => (
+                                <li key={item} className="flex gap-3">
+                                  <span
+                                    className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-burnt"
+                                    aria-hidden="true"
+                                  />
+                                  <span>{item}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
+
+                      {project.futureDevelopment &&
+                        project.futureDevelopment.length > 0 && (
+                          <div>
+                            <h4 className="font-mono text-[11px] uppercase tracking-[0.06em] text-burnt-deep">
+                              FUTURE DEVELOPMENT
+                            </h4>
+                            <ul className="mt-4 space-y-2.5 font-sans text-[15px] leading-[1.68] text-taupe-ink">
+                              {project.futureDevelopment.map((item) => (
+                                <li key={item} className="flex gap-3">
+                                  <span
+                                    className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-burnt"
+                                    aria-hidden="true"
+                                  />
+                                  <span>{item}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
+                    </div>
+                  </EditorialReveal>
+                </div>
+              )}
             </article>
           );
         })}
